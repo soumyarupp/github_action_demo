@@ -39,3 +39,4 @@ jobs:
       - name: Deploy application
         run: |
           pm2 restart github-action-demo || pm2 start dist/server.js --name github-action-demo
+          pm2 save
