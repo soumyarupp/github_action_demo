@@ -5,7 +5,7 @@ const app = express();
 
 app.get("/", (req, res) => {
     res.json({
-        message: "Node.js application deployed successfully"
+        message: "Node.js application deployed successfully..."
     });
 });
 
